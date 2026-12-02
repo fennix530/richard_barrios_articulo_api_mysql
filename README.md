@@ -133,3 +133,4 @@ https://github.com/fennix530/richard_barrios_articulo_api_mysql
 
 ## Video demostrativo
 
+https://youtu.be/pr8KLwn91PA
